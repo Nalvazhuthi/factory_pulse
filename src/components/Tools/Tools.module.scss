@@ -1,0 +1,54 @@
+.tools-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  transform: translate(0%, -50%);
+  z-index: 1;
+
+  .tool {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #fff;
+
+    position: relative;
+    cursor: pointer;
+    .title {
+      position: absolute;
+      right: -8px;
+      transform: translateX(100%);
+      background-color: white;
+      padding: 6px 12px;
+      border-radius: 100px;
+      display: none;
+      &::before {
+        content: "";
+        position: absolute;
+        left: -5px;
+        top: 50%;
+        transform: translateY(-50%);
+
+        width: 6px;
+        height: 8px;
+
+        background: white;
+
+        clip-path: polygon(100% 0, 0 50%, 100% 100%);
+      }
+    }
+
+    &:hover {
+      .title {
+        display: block;
+      }
+    }
+  }
+}

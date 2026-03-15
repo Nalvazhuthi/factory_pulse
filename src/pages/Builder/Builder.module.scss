@@ -1,0 +1,23 @@
+.builder-container {
+  position: relative;
+  height: calc(100% - 62px);
+  flex: 1;
+
+  .layout-upload-container {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 10;
+
+    button {
+      padding: 8px 16px;
+      border: none;
+      background: #000000;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+  }
+  
+}
